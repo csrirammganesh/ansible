@@ -1,0 +1,8 @@
+.terraform.lock.hcl
+sriram-ki-key.pub
+sriram-ki-key
+terraform.tfstate
+terraform.tfstate.backup
+providers.tf
+terraform.tf
+.terraform
